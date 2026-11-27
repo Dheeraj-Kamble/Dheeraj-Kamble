@@ -6,13 +6,13 @@ I build practical applications and turn real-world data into clear, useful insig
 
 ## Featured projects
 
-### 📊 [India E-Commerce Sales Dashboard](https://github.com/Dheeraj-Kamble/india-ecommerce-sales-dashboard)
+### 📊 [E-Commerce Sales Dashboard](https://github.com/Dheeraj-Kamble/ecommerce-sales-dashboard)
 An end-to-end SQL Server and Power BI project using Indian retail sales data. Cleaned and validated source files in SQL, then built a connected four-page report with a business recommendation.
 
 **Highlights:** ₹431.5K sales · ₹24.0K profit · 98.99% of target  
 **Tools:** SQL Server · T-SQL · Power BI · DAX
 
-![India E-Commerce Sales Dashboard preview](https://raw.githubusercontent.com/Dheeraj-Kamble/india-ecommerce-sales-dashboard/main/LinkedIn_Dashboard_Preview.png)
+![E-Commerce Sales Dashboard preview](https://raw.githubusercontent.com/Dheeraj-Kamble/ecommerce-sales-dashboard/main/LinkedIn_Dashboard_Preview.png)
 
 ### 🛒 [SmartCart Customer Segmentation](https://github.com/Dheeraj-Kamble/smartcart-customer-segmentation)
 A customer analytics workflow using feature engineering, PCA, and agglomerative clustering, with visual summaries of the results.

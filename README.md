@@ -1,6 +1,6 @@
 # Hi, I’m Dheeraj 👋
 
-**Full-stack development · Data analytics · Business intelligence**
+**Data analytics · Business intelligence · Full-stack development**
 
 I build practical applications and turn real-world data into clear, useful insights.
 
@@ -24,6 +24,23 @@ A full-stack fire-monitoring demo with camera capture, configurable alerts, a da
 
 **Tools:** React · Node.js · Express · MongoDB · TensorFlow.js
 
+## Additional analytics projects
+
+### Blinkit Business Intelligence Dashboard
+A Power BI and DAX sales dashboard tracking revenue, profit margin, order volume, and regional performance with dynamic KPI measures.
+
+**Tools:** Power BI · DAX
+
+### Monday Coffee: Sales & Market Expansion
+Used advanced SQL and exploratory analysis to compare city demand, sales, customer counts, and operating costs, then rank expansion opportunities. Recommended Pune, Delhi, and Jaipur for further evaluation.
+
+**Tools:** SQL · Python
+
+### Diabetes Prediction
+A mentor-guided machine learning project completed during a Data Science internship, focused on preprocessing and model evaluation.
+
+**Tools:** Python · scikit-learn
+
 ## Tools I work with
 
 **Data & BI:** SQL Server · T-SQL · Power BI · DAX · Python · pandas · scikit-learn · Matplotlib  
@@ -31,4 +48,4 @@ A full-stack fire-monitoring demo with camera capture, configurable alerts, a da
 
 ---
 
-Thanks for visiting. Each project README includes the problem, approach, results, and files to explore.
+Thanks for visiting. Each linked project README includes the problem, approach, results, and files to explore.

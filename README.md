@@ -17,6 +17,10 @@ A customer analytics workflow using feature engineering, PCA, and agglomerative 
 
 JavaScript · React · Node.js · Express · MongoDB · Python · pandas · scikit-learn · Matplotlib
 
+## Keywords
+
+Data Analytics · SQL · Power BI · Python · Machine Learning · Customer Segmentation · PCA · scikit-learn · Matplotlib · Full-Stack Development · React · Node.js · Express · MongoDB · Computer Vision · Fire Detection · TensorFlow.js · Alert Systems
+
 ---
 
 Thanks for stopping by. Explore the projects above to see what I’ve been building.

@@ -1,51 +1,63 @@
-# Hi, I’m Dheeraj 👋
+# Hi, I'm Dheeraj
 
-**Data analytics  · Full-stack development**
+I'm a data analyst based in Pune, India. I studied AI/ML engineering and now
+focus on analytics and BI work. I like taking a messy dataset and turning it
+into something a team can actually use.
 
-I build practical applications and turn real-world data into clear, useful insights.
+I'm looking for junior data analyst and business intelligence roles.
 
-## Featured projects
+## Selected projects
 
-### 📊 [E-Commerce Sales Dashboard](https://github.com/Dheeraj-Kamble/ecommerce-sales-dashboard)
-An end-to-end SQL Server and Power BI project using Indian retail sales data. Cleaned and validated source files in SQL, then built a connected four-page report with a business recommendation.
+### Customer Churn & Cohort Retention
 
-**Highlights:** ₹431.5K sales · ₹24.0K profit · 98.99% of target  
-**Tools:** SQL Server · T-SQL · Power BI · DAX
+[Repo](https://github.com/Dheeraj-Kamble/customer-churn-cohort-dashboard) ·
+[Report](https://github.com/Dheeraj-Kamble/customer-churn-cohort-dashboard/blob/main/REPORT.md)
 
-![E-Commerce Sales Dashboard preview](https://raw.githubusercontent.com/Dheeraj-Kamble/ecommerce-sales-dashboard/main/LinkedIn_Dashboard_Preview.png)
+SQL and Python analysis of 7,043 telecom customers. The dashboard covers churn
+by tenure, contract, product and payment method, and the repo includes the
+queries, the pipeline and a written report.
 
-### 🛒 [SmartCart Customer Segmentation](https://github.com/Dheeraj-Kamble/smartcart-customer-segmentation)
-A customer analytics workflow using feature engineering, PCA, and agglomerative clustering, with visual summaries of the results.
+**7,043 customers · 26.5% churn · ₹15.86 Cr annualised revenue at risk**  
+`SQL` `Python` `pandas` `SQLite` `Chart.js`
 
-**Tools:** Python · pandas · scikit-learn · Matplotlib
+<img src="https://raw.githubusercontent.com/Dheeraj-Kamble/customer-churn-cohort-dashboard/main/assets/dashboard.png" alt="Customer churn dashboard" width="720">
 
-### 🔥 [Fire Detection and Alert System](https://github.com/Dheeraj-Kamble/fire-detection-alert-system)
-A full-stack fire-monitoring demo with camera capture, configurable alerts, a dashboard, and alert history.
+### E-Commerce Sales Dashboard
 
-**Tools:** React · Node.js · Express · MongoDB · TensorFlow.js
+[Repo](https://github.com/Dheeraj-Kamble/ecommerce-sales-dashboard)
 
-## Additional analytics projects
+SQL Server and Power BI analysis of Indian e-commerce sales, targets and
+profitability. Four connected report pages, DAX measures, and a margin-review
+recommendation.
 
-### Blinkit Business Intelligence Dashboard
-A Power BI and DAX sales dashboard tracking revenue, profit margin, order volume, and regional performance with dynamic KPI measures.
+**₹431.5K sales · ₹24.0K profit · 98.99% of target**  
+`SQL Server` `T-SQL` `Power BI` `DAX`
 
-**Tools:** Power BI · DAX
+<img src="https://raw.githubusercontent.com/Dheeraj-Kamble/ecommerce-sales-dashboard/main/LinkedIn_Dashboard_Preview.png" alt="E-commerce sales dashboard" width="720">
 
-### Monday Coffee: Sales & Market Expansion
-Used advanced SQL and exploratory analysis to compare city demand, sales, customer counts, and operating costs, then rank expansion opportunities. Recommended Pune, Delhi, and Jaipur for further evaluation.
+### SmartCart Customer Segmentation
 
-**Tools:** SQL · Python
+[Repo](https://github.com/Dheeraj-Kamble/smartcart-customer-segmentation)
 
-### Diabetes Prediction
-A mentor-guided machine learning project completed during a Data Science internship, focused on preprocessing and model evaluation.
+Feature engineering, PCA and agglomerative clustering on customer data, with
+cluster profiles and charts.
 
-**Tools:** Python · scikit-learn
+`Python` `pandas` `scikit-learn` `Matplotlib`
 
-## Tools I work with
+## Other work
 
-**Data & BI:** SQL Server · T-SQL · Power BI · DAX · Python · pandas · scikit-learn · Matplotlib  
-**Application development:** JavaScript · React · Node.js · Express · MongoDB · TensorFlow.js
+I also built a full-stack fire detection demo with a live camera feed, alert
+popups and MongoDB-backed history.
 
----
+[Fire Detection and Alert System](https://github.com/Dheeraj-Kamble/fire-detection-alert-system)  
+`React` `Node.js` `Express` `MongoDB` `TensorFlow.js`
 
-Thanks for visiting. Each linked project README includes the problem, approach, results, and files to explore.
+## Tools
+
+**Data and BI:** SQL Server, T-SQL, Power BI, DAX, Python, pandas, scikit-learn, Matplotlib  
+**App development:** JavaScript, React, Node.js, Express, MongoDB, TensorFlow.js
+
+## Contact
+
+- LinkedIn: [dheeraj-kamble-4a5888320](https://www.linkedin.com/in/dheeraj-kamble-4a5888320/)
+- Email: dheerajbabasokamble@gmail.com

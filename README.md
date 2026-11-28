@@ -1,6 +1,6 @@
 # Hi, I’m Dheeraj 👋
 
-**Data analytics · Business intelligence · Full-stack development**
+**Data analytics  · Full-stack development**
 
 I build practical applications and turn real-world data into clear, useful insights.
 

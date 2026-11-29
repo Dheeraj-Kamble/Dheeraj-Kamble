@@ -1,0 +1,30 @@
+[
+  {
+    "input_file":"zomato.csv",
+    "input_rows":51717,
+    "rows_after_exact_deduplication":51717,
+    "duplicate_rows_removed":0,
+    "rating_missing_after_cleaning":10052,
+    "cost_missing_after_cleaning":346,
+    "location_missing":21,
+    "columns_in_source":[
+      "url",
+      "address",
+      "name",
+      "online_order",
+      "book_table",
+      "rate",
+      "votes",
+      "phone",
+      "location",
+      "rest_type",
+      "dish_liked",
+      "cuisines",
+      "approx_cost(for two people)",
+      "reviews_list",
+      "menu_item",
+      "listed_in(type)",
+      "listed_in(city)"
+    ]
+  }
+]

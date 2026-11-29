@@ -8,6 +8,17 @@ I'm looking for junior data analyst and business intelligence roles.
 
 ## Selected projects
 
+### Zomato Restaurant Analysis
+
+[Project files](https://github.com/Dheeraj-Kamble/Dheeraj-Kamble/tree/main/projects/zomato-restaurant-analysis) · [Dashboard preview](https://github.com/Dheeraj-Kamble/Dheeraj-Kamble/blob/main/projects/zomato-restaurant-analysis/dashboard_preview.png)
+
+Python and SQL analysis of 51,717 historical Bengaluru restaurant listings, with a Power BI-ready dataset, location and cuisine summaries, and a dashboard preview.
+
+**51,717 listings · 41,665 rated · ₹400 median cost for two**  
+`Python` `pandas` `SQL` `Power BI`
+
+<img src="https://raw.githubusercontent.com/Dheeraj-Kamble/Dheeraj-Kamble/main/projects/zomato-restaurant-analysis/dashboard_preview.png" alt="Zomato Bengaluru restaurant dashboard" width="720">
+
 ### Customer Churn & Cohort Retention
 
 [Repo](https://github.com/Dheeraj-Kamble/customer-churn-cohort-dashboard) ·

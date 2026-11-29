@@ -1,0 +1,9 @@
+.venv/
+.vendor/
+.kagglehub/
+__pycache__/
+data/raw/*
+data/processed/restaurants_clean.csv
+data/processed/zomato.db
+*.db
+*.sqlite

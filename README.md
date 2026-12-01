@@ -1,3 +1,18 @@
+## Toolkit
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+
+**Analytics:** SQL, T-SQL, Python, pandas, scikit-learn, Matplotlib, Power BI, DAX  
+
+
+
+## More work
+
+
+- 🔥 [Fire Detection and Alert System](https://github.com/Dheeraj-Kamble/fire-detection-alert-system) — BE final-year project: a full-stack fire detection demo with a live camera feed, alert popups, and MongoDB-backed history
+
 <div align="center">
 **7,043 customers · 26.5% churn · ₹15.86 Cr annualised revenue at risk**
 
@@ -47,20 +62,7 @@ Customer feature engineering, PCA, and agglomerative clustering with interpretab
 </table>
 
 
-## Toolkit
 
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-
-**Analytics:** SQL, T-SQL, Python, pandas, scikit-learn, Matplotlib, Power BI, DAX  
-
-
-
-## More work
-
-
-- 🔥 [Fire Detection and Alert System](https://github.com/Dheeraj-Kamble/fire-detection-alert-system) — BE final-year project: a full-stack fire detection demo with a live camera feed, alert popups, and MongoDB-backed history
 - 🏏 [IPL Data Analysis](https://github.com/Dheeraj-Kamble/ipl-data-analysis)
 - 🛍️ [Flipkart Product Price Analysis](https://github.com/Dheeraj-Kamble/Flipkart-Product-Price-Analysis)
 

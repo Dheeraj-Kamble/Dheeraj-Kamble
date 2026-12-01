@@ -54,7 +54,7 @@ Customer feature engineering, PCA, and agglomerative clustering with interpretab
 
 
 **Analytics:** SQL, T-SQL, Python, pandas, scikit-learn, Matplotlib, Power BI, DAX  
-**Building:** JavaScript, React, Node.js, Express, MongoDB, TensorFlow.js
+
 
 
 ## More work
